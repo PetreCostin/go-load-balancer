@@ -1,0 +1,16 @@
+services:
+  lb:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on: [backend1, backend2, backend3]
+
+  backend1:
+    build: .
+    entrypoint: ["/backend", "-port", "9001", "-name", "backend1"]
+  backend2:
+    build: .
+    entrypoint: ["/backend", "-port", "9001", "-name", "backend2"]
+  backend3:
+    build: .
+    entrypoint: ["/backend", "-port", "9001", "-name", "backend3"]

@@ -1,0 +1,18 @@
+{
+  "listen": ":8080",
+  "strategy": "least-connections",
+  "backends": [
+    "http://backend1:9001",
+    "http://backend2:9001",
+    "http://backend3:9001"
+  ],
+  "healthCheck": {
+    "path": "/health",
+    "intervalSeconds": 3
+  },
+  "rateLimit": {
+    "enabled": true,
+    "requestsPerSecond": 20,
+    "burst": 40
+  }
+}

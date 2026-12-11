@@ -1,0 +1,9 @@
+/lb
+/backend
+*.exe
+*.test
+*.out
+coverage.*
+.idea/
+.vscode/
+.DS_Store
